@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Leo English",
+  "description": "即时英语学习：利用 AI 瞬间生成任意主题的 30 个高频词与双语实战语境。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
